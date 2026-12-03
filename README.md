@@ -13,7 +13,7 @@
 | `npm run dev` | 起开发服务器，改代码自动热更新 |
 | `npm run build` | 把 React 源码打包成可发布的静态文件到 dist/ |
 | `npm run preview` | 用静态服务器跑 dist/，发布前验证产物 |
-| `git push` | 推送到 GitHub，触发 Actions 自动构建并部署 |
+| `npx gh-pages -d dist` | 把构建产物推到 gh-pages 分支，GitHub Pages 从该分支发布 |
 
 ## 关键配置
 

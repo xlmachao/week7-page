@@ -16,8 +16,8 @@ const steps = [
   {
     no: '03',
     title: '发布到公网',
-    cmd: 'git push',
-    text: 'GitHub Actions 自动构建并部署，几分钟后拿到一个 https 地址，手机流量也能打开。',
+    cmd: 'npx gh-pages -d dist',
+    text: '把构建好的 dist/ 推到 gh-pages 分支，GitHub Pages 自动部署，几分钟后拿到一个 https 地址，手机流量也能打开。',
   },
 ]
 
